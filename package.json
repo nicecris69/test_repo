@@ -1,0 +1,10 @@
+{
+  "name": "today-news-dashboard",
+  "version": "1.0.0",
+  "description": "오늘의 주요 뉴스 집계 대시보드",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}
